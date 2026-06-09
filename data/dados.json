@@ -1,0 +1,42 @@
+{
+    "clientes": [
+        {
+            "cliente_id": 1,
+            "nome": "Joao Silva",
+            "telefone": "1199999-1111",
+            "prioridade": true,
+            "ativo": true
+        },
+        {
+            "cliente_id": 2,
+            "nome": "Maria Souza",
+            "telefone": "1198888-2222",
+            "prioridade": false,
+            "ativo": true
+        },
+        {
+            "cliente_id": 3,
+            "nome": "Carlos Lima",
+            "telefone": "1197777-3333",
+            "prioridade": false,
+            "ativo": true
+        }
+    ],
+    "atendentes": [
+        {
+            "atendente_id": 1,
+            "nome": "Ana Paula",
+            "ocupado": false,
+            "cliente_atual_id": null
+        },
+        {
+            "atendente_id": 2,
+            "nome": "Bruno Costa",
+            "ocupado": false,
+            "cliente_atual_id": null
+        }
+    ],
+    "historico": [],
+    "abertos": [],
+    "proximo_atendimento_id": 1
+}
